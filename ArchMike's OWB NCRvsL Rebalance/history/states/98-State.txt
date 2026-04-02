@@ -1,0 +1,20 @@
+state = {
+	id = 98
+	name = "STATE_98"
+	resources={
+		metal = 1
+	}
+	history={
+		owner = CRZ
+		add_core_of = CRZ
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces={
+		6333
+	}
+	manpower=121
+	state_category=rural
+}

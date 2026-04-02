@@ -1,0 +1,148 @@
+﻿##### Starting Division Templates #####
+division_template = {
+	name = "Freedom Figthers"
+	priority = 0
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 2 y = 0 }
+		militia = { x = 3 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 1 y = 1 }
+		militia = { x = 2 y = 1 }
+		militia = { x = 3 y = 1 }
+	}
+}
+
+division_template = {
+	name = "The Cause"
+	template_counter = 92
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+	}
+}
+
+division_template = {
+	name = "Cause Paladins"
+	template_counter = 87
+	priority = 2
+	regiments = {
+		power_armour = { x = 0 y = 0 }
+		power_armour = { x = 0 y = 1 }
+		power_armour = { x = 1 y = 0 }
+		power_armour = { x = 1 y = 1 }
+		power_armour = { x = 2 y = 0 }
+		power_armour = { x = 2 y = 1 }
+	}
+	support = {
+		anti_tank_company = { x = 0 y = 0 }
+	}
+}
+
+##### Starting Army #####
+units = {
+	# Elite Divisions
+	division = { name = "Knights of Epsilon" location = 4336 division_template = "Cause Paladins" start_experience_factor = 0.55 }
+
+	# The Cause
+	division = { name = "Gresham Soldiers" location = 4336 division_template = "The Cause" start_experience_factor = 0.3 }
+	division = { name = "Fort Willamette Soldiers" location = 4336 division_template = "The Cause" start_experience_factor = 0.3 }
+	division = { name = "The Couve Soldiers" location = 4336 division_template = "The Cause" start_experience_factor = 0.3 }
+	division = { name = "Hood Soldiers" location = 4336 division_template = "The Cause" start_experience_factor = 0.1 }
+	division = { name = "North Portland Soldiers" location = 4336 division_template = "The Cause" start_experience_factor = 0.1 }
+	division = { name = "East Portland Soldiers" location = 4336 division_template = "The Cause" start_experience_factor = 0.1 }
+
+	# Portland Conscripts (40 Divisions)
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Portland Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+
+	# Yakama Conscripts (20 Divisions)
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+	division = { name = "Yakama Conscripts" location = 4336 division_template = "Freedom Figthers" start_experience_factor = 0.1 }
+}
+##### Starting Production #####
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = energy_equipment_2
+			creator = "TCA"
+		}
+		requested_factories = 3
+		progress = 0.75
+		efficiency = 100
+	}
+	add_equipment_production = {
+		equipment = {
+			type = power_armor_equipment_2
+			creator = "TCA"
+		}
+		requested_factories = 1
+		progress = 0.75
+		efficiency = 100
+	}
+	add_equipment_to_stockpile = {
+    type = energy_equipment_1	
+    amount = 15000
+    producer = TCA
+}
+}

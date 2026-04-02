@@ -1,0 +1,17 @@
+state = {
+	id = 625
+	name = "STATE_625"
+	manpower = 54
+	state_category = rural
+	resources={
+		metal = 1
+	}
+	history = {
+		owner = CLK
+		add_core_of = CLK
+	}
+
+	provinces = {
+		6331
+	}
+}

@@ -1,0 +1,165 @@
+﻿capital = 37
+add_manpower = 30000
+oob = "TCA_2275"
+
+set_technology = {
+	basic_supply_transport_tech = 1
+	infantry_tech_level_tribal = 1
+	infantry_tech_level_settler = 1
+	infantry_tech_level_scientific = 1
+	support_tech_level_tribal = 1
+	support_tech_level_settler = 1
+	support_tech_level_scientific = 1
+	special_forces_tech_level_tribal = 1
+	special_forces_tech_level_settler = 1
+	#special_forces_tech_level_scientific = 1
+	power_armour_tech_level_tribal = 1
+	power_armour_tech_level_settler = 1
+	power_armour_tech_level_scientific = 1
+	vehicles_tech_level_tribal = 1
+	vehicles_tech_level_settler = 1
+	#vehicles_tech_level_scientific = 1
+	robotics_tech_level_tribal = 1
+	robotics_tech_level_settler = 1
+	#robotics_tech_level_scientific = 1
+	air_tech_level_tribal = 1
+	air_tech_level_settler = 1
+	#air_tech_level_scientific = 1
+	naval_tech_level_tribal = 1
+	naval_tech_level_settler = 1
+	#naval_tech_level_scientific = 1
+	tools_tech_level_tribal = 1
+	tools_tech_level_settler = 1
+	#tools_tech_level_scientific = 1
+	habitation_tech_level_tribal = 1
+	habitation_tech_level_settler = 1
+	#habitation_tech_level_scientific = 1
+	exploitation_tech_level_tribal = 1
+	exploitation_tech_level_settler = 1
+	#exploitation_tech_level_scientific = 1
+	electronics_tech_level_tribal = 1
+	electronics_tech_level_settler = 1
+	#electronics_tech_level_scientific = 1
+	#
+	elite_army = 1
+	standard_weaponry_tech = 1
+	melee_weaponry_tech_1 = 1
+	ballistic_weaponry_tech_1 = 1
+	energy_weaponry_tech_1 = 1
+	energy_weapon_emitter_tech = 1
+	energy_weaponry_tech_2 = 1
+	support_weaponry = 1
+	anti_tank_equipment_tech_1 = 1
+	#spec_ops_equipment_tech_1 = 1
+	#spec_ops_equipment_tech_2 = 1
+	#hardening_armour_tech = 1
+	stripped_pa_tech = 1
+	weight_support_frame_pa_tech_1 = 1
+	weight_support_frame_pa_tech_2 = 1
+	simple_servo_tech = 1
+	wasteland_pa_tech = 1
+	scav_pa_tech = 1
+	nautics_tech_1 = 1
+	light_navy_hull_tech_1 = 1
+	#waterproof_sealing_tech = 1
+}
+
+set_stability = 0.35
+set_war_support = 0.7
+set_convoys = 55
+set_research_slots = 5
+
+set_country_flag = is_brotherhood_nation
+set_country_flag = is_brotherhood_nation_proper
+set_country_flag = is_midwestern_brotherhood_nation
+set_country_flag = west_coast_canadian
+set_country_flag = elite_doctrine_ai
+set_country_flag = no_generic_advisor
+set_country_flag = no_generic_chief
+set_country_flag = no_generic_high_command
+set_country_flag = power_armor_doctrine_ai
+set_country_flag = infantry_energy_ai
+
+set_variable = { never_return_stolen_territory = 1 }
+
+set_politics = {
+	ruling_party = people
+	elections_allowed = no
+}
+
+set_popularities = {
+	people = 84
+	elites = 6
+	intellectuals = 10
+	ruler = 0
+}
+
+recruit_character = TCA_abel
+recruit_character = TCA_betty
+recruit_character = TCA_dan
+recruit_character = TCA_scribe_matt
+recruit_character = TCA_paladin_matt
+recruit_character = TCA_scribe_johnson
+recruit_character = TCA_paladin_samuel
+recruit_character = TCA_scout_fritz
+recruit_character = TCA_scribe_percy
+recruit_character = TCA_scout_joe
+recruit_character = TCA_paladin_john
+recruit_character = TCA_knight_andrew
+recruit_character = TCA_scribe_liam
+recruit_character = TCA_scout_johnson
+recruit_character = TCA_head_paladin_james
+recruit_character = TCA_paladin_oliver
+recruit_character = TCA_knight_peter
+
+add_ideas = {
+	bunkerblues
+	initiates
+	mutant_law_both
+	outsider_law_brotherhood_knights
+	officer_law_military_academy
+	training_law_military_academy
+	war_economy
+	tca_glorious_purpose
+	wbh_tca_split
+}
+
+add_opinion_modifier = {
+	target = WBH
+	modifier = tca_twisted_legacy
+}
+
+#4.0; No shared values anymore!
+#add_opinion_modifier = {
+#	target = TIM
+#	modifier = tca_shared_value
+#}
+
+add_opinion_modifier = {
+	target = PMR
+	modifier = tca_pirates
+}
+WBH = {
+	add_opinion_modifier = {
+		target = TCA
+		modifier = tca_pathetic_exiles
+	}
+}
+37 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+65 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+66 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+105 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+230 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+351 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+468 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+509 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+540 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+599 = { add_dynamic_modifier = { modifier = bos_lost_hills_logistics_state days = 1460 } }
+
+#4.0; No shared values anymore!
+#TIM = {
+#	add_opinion_modifier = {
+#		target = TCA
+#		modifier = tca_shared_value
+#	}
+#}

@@ -1,0 +1,27 @@
+state = {
+	id = 384
+	name = "STATE_384"
+	manpower = 3384
+	state_category = rural
+
+	resources = {
+		water = 4
+		metal = 4
+	}
+
+	history = {
+		owner = ANO
+		add_core_of = ANO
+		victory_points = {
+			8258 5
+		}
+		buildings = {
+			infrastructure = 2
+			arms_factory = 1
+		}
+	}
+
+	provinces = {
+		1292 1557 3078 2583 8222 8252 8255 8256 8257 8258 8261 8323 8349 8356
+	}
+}

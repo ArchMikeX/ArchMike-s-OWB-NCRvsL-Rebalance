@@ -1,0 +1,21 @@
+state = {
+	id = 459
+	name = "STATE_459"
+	manpower = 45
+	state_category = rural
+		resources={
+		metal = 1
+	}
+	history = {
+		owner = EHT
+		add_core_of = EHT
+		add_core_of = WEN #A country that can appear through revolts or liberation/puppeting
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		6340
+	}
+}

@@ -1,0 +1,151 @@
+﻿##### Starting Division Templates #####
+division_template = {
+	name = "Slaves"
+	priority = 0
+	regiments = {
+		militia = { x = 0 y = 0 }
+		militia = { x = 1 y = 0 }
+		militia = { x = 2 y = 0 }
+		militia = { x = 3 y = 0 }
+		militia = { x = 0 y = 1 }
+		militia = { x = 1 y = 1 }
+		militia = { x = 2 y = 1 }
+		militia = { x = 3 y = 1 }
+	}
+}
+
+division_template = {
+	name = "Raider Warband"
+	template_counter = 2
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 2 y = 0 }
+	}
+}
+
+division_template = {
+	name = "PA Company"
+	template_counter = 82
+	regiments = {
+		power_armour = { x = 0 y = 0 }
+		power_armour = { x = 0 y = 1 }
+		power_armour = { x = 1 y = 0 }
+		power_armour = { x = 1 y = 1 }
+		power_armour = { x = 2 y = 0 }
+		power_armour = { x = 2 y = 1 }
+	}
+	support = {
+		anti_tank_company = { x = 0 y = 0 }
+	}
+}
+
+##### Starting Army #####
+units = {
+	# Elite Divisions
+	division = { name = "Forlorn Ghosts" location = 9239 division_template = "PA Company" start_experience_factor = 0.7 }
+	division = { name = "Olympia Overseers" location = 9239 division_template = "PA Company" start_experience_factor = 0.7 }
+	division = { name = "The Patriots" location = 9239 division_template = "PA Company" start_experience_factor = 0.7 }
+
+	# Raider Warbands
+	division = { name = "Lance 27" location = 9239 division_template = "Raider Warband" start_experience_factor = 0.3 }
+	division = { name = "Plasma Core" location = 9239 division_template = "Raider Warband" start_experience_factor = 0.3 }
+	division = { name = "Rodriguez's Sons" location = 9239 division_template = "Raider Warband" start_experience_factor = 0.3 }
+	division = { name = "Maw Exiles" location = 9239 division_template = "Raider Warband" start_experience_factor = 0.1 }
+	division = { name = "Fred's Men" location = 9239 division_template = "Raider Warband" start_experience_factor = 0.1 }
+	division = { name = "Red Wrists" location = 9239 division_template = "Raider Warband" start_experience_factor = 0.1 }
+	division = { name = "Masked Ones" location = 9239 division_template = "Raider Warband" start_experience_factor = 0.1 }
+	division = { name = "Old Country Turncoats" location = 9239 division_template = "Raider Warband" start_experience_factor = 0.1 }
+	
+	# Seattle Slaves (40 Divisions)
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Seattle Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+
+	# Olympia Slaves (20 Divisions)
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+	division = { name = "Olympia Slaves" location = 9239 division_template = "Slaves" start_experience_factor = 0.1 }
+}
+##### Starting Production #####
+instant_effect = {
+	add_equipment_production = {
+		equipment = {
+			type = energy_equipment_2
+			creator = "WBH"
+		}
+		requested_factories = 3
+		progress = 0.75
+		efficiency = 100
+	}
+	add_equipment_production = {
+		equipment = {
+			type = power_armor_equipment_2
+			creator = "WBH"
+		}
+		requested_factories = 2
+		progress = 0.75
+		efficiency = 100
+	}
+	add_equipment_to_stockpile = {
+    type = energy_equipment_1	
+    amount = 15000
+    producer = WBH
+}
+}

@@ -1,0 +1,21 @@
+state = {
+	id = 415
+	name = "STATE_415"
+		resources={
+		metal = 1
+	}
+	manpower = 236
+	state_category = rural
+
+	history = {
+		owner = HAN
+		add_core_of = HAN
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		6638
+	}
+}

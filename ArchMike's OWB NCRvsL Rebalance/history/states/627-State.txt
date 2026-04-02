@@ -1,0 +1,21 @@
+state = {
+	id = 627
+	name = "STATE_627"
+	manpower = 66
+	state_category = rural
+		resources={
+		metal = 1
+	}
+	history = {
+		owner = NCN
+		add_core_of = NCN
+		add_core_of = BRI
+			buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		6339
+	}
+}

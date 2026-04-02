@@ -1,0 +1,21 @@
+state = {
+	id = 619
+	name = "STATE_619"
+	manpower = 124
+	state_category = rural
+		resources={
+		metal = 1
+	}
+
+	history = {
+		owner = TAR
+		add_core_of = TAR
+				buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		6325
+	}
+}

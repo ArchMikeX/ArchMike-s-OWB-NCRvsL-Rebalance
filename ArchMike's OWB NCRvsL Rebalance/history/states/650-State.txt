@@ -1,0 +1,20 @@
+state = {
+	id = 650
+	name = "STATE_650"
+	manpower = 65
+	state_category = rural
+	resources = {
+		metal = 1
+	}
+
+	history = {
+		owner = BVC
+		add_core_of = BVC
+		buildings = {
+		infrastructure = 1
+	}
+}
+	provinces = {
+		4644
+	}
+}

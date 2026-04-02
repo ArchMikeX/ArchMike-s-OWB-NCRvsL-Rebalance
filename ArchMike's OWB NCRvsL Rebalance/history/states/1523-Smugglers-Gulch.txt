@@ -1,0 +1,22 @@
+state = {
+	id = 1523
+	name = "STATE_1523"
+
+	history={
+		owner = NCR
+		add_core_of = NCR
+		victory_points = {
+			4977 2
+		}
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 1
+		}
+	}
+
+	provinces={
+		4708 4977 2653 2655 2649 4971 4638
+	}
+	manpower=2951
+	state_category=rural
+}

@@ -1,0 +1,21 @@
+state = {
+	id = 735
+	name = "STATE_735"
+	resources={
+		metal = 1
+	}
+
+	history={
+		owner = YKZ
+		add_core_of = YKZ
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		8812
+	}
+	manpower=219
+	state_category=rural
+	
+}

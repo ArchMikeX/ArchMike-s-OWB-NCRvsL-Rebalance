@@ -1,0 +1,20 @@
+
+state={
+	id=949
+	name="STATE_949"
+		resources={
+		metal = 1
+	}
+	history={
+		owner = BDT
+		add_core_of = BDT
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		1434
+	}
+	manpower=951
+	state_category=rural
+}

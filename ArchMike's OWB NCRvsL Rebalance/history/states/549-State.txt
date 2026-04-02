@@ -1,0 +1,21 @@
+state = {
+	id = 549
+	name = "STATE_549"
+	manpower = 121
+	state_category = rural
+	resources={
+		metal = 1
+	}
+	history = {
+		owner = NCN
+		add_core_of = NCN
+		add_core_of = FAR
+			buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		6338
+	}
+}

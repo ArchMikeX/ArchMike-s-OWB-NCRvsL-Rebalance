@@ -1,0 +1,30 @@
+state = {
+	id = 42
+	name = "STATE_42"
+	manpower = 1500
+	state_category = shanty
+
+	resources = {
+		water = 14
+	}
+
+	history = {
+		owner = WBH
+		add_core_of = WBH
+		victory_points = {
+			7392 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 1
+			dockyard = 2
+			7392 = {naval_base = 3}
+		}
+	}
+
+	provinces = {
+		7392 7393
+	}
+}

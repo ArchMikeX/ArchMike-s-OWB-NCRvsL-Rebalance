@@ -1,0 +1,22 @@
+state = {
+	id = 632
+	name = "STATE_632"
+	state_category = rural
+	resources = {
+		metal = 1
+	}
+	manpower = 87
+
+	history = {
+		owner = CES
+		add_core_of = CES
+		add_core_of = WAP
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		6624
+	}
+}

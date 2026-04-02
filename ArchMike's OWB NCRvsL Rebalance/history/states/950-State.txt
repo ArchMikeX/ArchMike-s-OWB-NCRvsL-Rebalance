@@ -1,0 +1,19 @@
+state={
+	id=950
+	name="STATE_950"
+		resources={
+		metal = 1
+	}
+	history={
+		owner = TIM
+		add_core_of = TIM
+		buildings = {
+			infrastructure = 1
+		}
+	}
+	provinces={
+		4080
+	}
+	manpower=105
+	state_category=rural
+}

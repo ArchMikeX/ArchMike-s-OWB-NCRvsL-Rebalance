@@ -1,0 +1,29 @@
+state = {
+	id = 221
+	name = "STATE_221"
+	manpower = 8000
+	state_category = city
+
+	history = {
+		owner = WBH
+		add_core_of = WBH
+		victory_points = {
+			7075 15
+		}
+		victory_points = {
+			7084 5
+		}
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 2
+			arms_factory = 2
+			air_base = 1
+			dockyard = 2
+			7075 = { naval_base = 1 }
+		}
+	}
+
+	provinces = {
+		4023 7075 7076 7077 7078 7079 7080 7081 7084 7085 7091 7092 7094 7096
+	}
+}

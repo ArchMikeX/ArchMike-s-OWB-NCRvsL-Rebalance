@@ -1,0 +1,19 @@
+state={
+	id=954
+	name="STATE_954"
+		resources={
+		metal = 1
+	}
+	history={
+		owner = ANO
+		add_core_of = ANO
+		buildings = {
+			infrastructure = 1
+		}
+}
+	provinces={
+		4523
+	}
+	manpower=164
+	state_category=rural
+}

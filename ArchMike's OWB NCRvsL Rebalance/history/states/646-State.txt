@@ -1,0 +1,16 @@
+state = {
+	id = 646
+	name = "STATE_646"
+	manpower = 52
+	state_category = wasteland
+	impassable = yes
+
+	history = {
+		owner = BLC
+		add_core_of = BLC
+	}
+
+	provinces = {
+		6657
+	}
+}

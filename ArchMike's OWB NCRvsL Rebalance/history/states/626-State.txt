@@ -1,0 +1,22 @@
+state = {
+	id = 626
+	name = "STATE_626"
+	manpower = 33
+	state_category = rural
+	
+	resources={
+		metal = 1
+	}
+
+	history = {
+		owner = UIN
+		add_core_of = UIN
+		buildings = {
+			infrastructure = 1
+		}
+	}
+
+	provinces = {
+		6337
+	}
+}
